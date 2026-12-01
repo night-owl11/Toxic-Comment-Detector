@@ -1,0 +1,1 @@
+Optional location for future datasets/exports. For the current setup, keep train.csv in the project root beside app.py.
